@@ -1,0 +1,1102 @@
+SAMPLE TERMINAL OUTPUT - Vehicle Rental Management System
+Recorded from a real run with scripted input on 2026-12-05. Dates will differ on your machine.
+Recorded on Linux with a test-only SQLite JDBC driver, not the Xerial driver or Windows CMD.
+
+
+========================================================================
+                    VEHICLE RENTAL MANAGEMENT SYSTEM
+========================================================================
+  1. Vehicle Management
+  2. Customer Management
+  3. Rental Management
+  4. Return Management
+  5. Payment Management
+  6. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 1
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Add Vehicle
+  2. Display All Vehicles
+  3. Update Vehicle
+  4. Delete Vehicle
+  5. Search Vehicle (ID or Name)
+  6. Manage Availability
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Vehicle name: Maruti Swift
+Type (Car/Bike/Scooter/Van...): Car
+Registration number: MH12AB1234
+Daily rate (Rs.): 1500
+[OK] Vehicle added with ID 1.
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Add Vehicle
+  2. Display All Vehicles
+  3. Update Vehicle
+  4. Delete Vehicle
+  5. Search Vehicle (ID or Name)
+  6. Manage Availability
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Vehicle name: Honda Activa
+Type (Car/Bike/Scooter/Van...): Scooter
+Registration number: MH12CD5678
+Daily rate (Rs.): 400
+[OK] Vehicle added with ID 2.
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Add Vehicle
+  2. Display All Vehicles
+  3. Update Vehicle
+  4. Delete Vehicle
+  5. Search Vehicle (ID or Name)
+  6. Manage Availability
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Vehicle name: Toyota Innova
+Type (Car/Bike/Scooter/Van...): Van
+Registration number: MH14EF4321
+Daily rate (Rs.): 3000
+[OK] Vehicle added with ID 3.
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Add Vehicle
+  2. Display All Vehicles
+  3. Update Vehicle
+  4. Delete Vehicle
+  5. Search Vehicle (ID or Name)
+  6. Manage Availability
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Vehicle name: Temp Bike
+Type (Car/Bike/Scooter/Van...): Bike
+Registration number: MH01ZZ0001
+Daily rate (Rs.): -50
+[ERROR] Enter an amount above 0, up to 9999999.99 (digits only, 2 decimals at most).
+Daily rate (Rs.): 300
+[OK] Vehicle added with ID 4.
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Add Vehicle
+  2. Display All Vehicles
+  3. Update Vehicle
+  4. Delete Vehicle
+  5. Search Vehicle (ID or Name)
+  6. Manage Availability
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 2
++----+---------------+---------+------------+-------------+-----------+
+| ID | Name          | Type    | Reg. No    | Rate/Day    | Status    |
++----+---------------+---------+------------+-------------+-----------+
+| 1  | Maruti Swift  | Car     | MH12AB1234 | Rs. 1500.00 | AVAILABLE |
+| 2  | Honda Activa  | Scooter | MH12CD5678 | Rs. 400.00  | AVAILABLE |
+| 3  | Toyota Innova | Van     | MH14EF4321 | Rs. 3000.00 | AVAILABLE |
+| 4  | Temp Bike     | Bike    | MH01ZZ0001 | Rs. 300.00  | AVAILABLE |
++----+---------------+---------+------------+-------------+-----------+
+4 record(s).
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Add Vehicle
+  2. Display All Vehicles
+  3. Update Vehicle
+  4. Delete Vehicle
+  5. Search Vehicle (ID or Name)
+  6. Manage Availability
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 3
+(Type :q at any prompt to cancel.)
+Vehicle ID: 2
+Press Enter to keep the value shown in [brackets].
+Vehicle name [Honda Activa]: 
+Type [Scooter]: 
+Registration number [MH12CD5678]: 
+Daily rate (Rs.) [400.00]: 450
+[OK] Vehicle updated. Existing rentals keep the rate they were booked at.
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Add Vehicle
+  2. Display All Vehicles
+  3. Update Vehicle
+  4. Delete Vehicle
+  5. Search Vehicle (ID or Name)
+  6. Manage Availability
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 4
+(Type :q at any prompt to cancel.)
+Vehicle ID: 4
+Delete Temp Bike (MH01ZZ0001)? (y/n): y
+[OK] Vehicle deleted.
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Add Vehicle
+  2. Display All Vehicles
+  3. Update Vehicle
+  4. Delete Vehicle
+  5. Search Vehicle (ID or Name)
+  6. Manage Availability
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 5
+(Type :q at any prompt to cancel.)
+Enter vehicle ID or part of the name: swift
++----+--------------+------+------------+-------------+-----------+
+| ID | Name         | Type | Reg. No    | Rate/Day    | Status    |
++----+--------------+------+------------+-------------+-----------+
+| 1  | Maruti Swift | Car  | MH12AB1234 | Rs. 1500.00 | AVAILABLE |
++----+--------------+------+------------+-------------+-----------+
+1 record(s).
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Add Vehicle
+  2. Display All Vehicles
+  3. Update Vehicle
+  4. Delete Vehicle
+  5. Search Vehicle (ID or Name)
+  6. Manage Availability
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 6
+(Type :q at any prompt to cancel.)
+Vehicle ID: 3
+  Current status    : AVAILABLE
+  1. Mark as AVAILABLE (back in service)
+  2. Mark as MAINTENANCE (not rentable)
+Choose 1 or 2: 2
+[OK] Toyota Innova is now MAINTENANCE.
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Add Vehicle
+  2. Display All Vehicles
+  3. Update Vehicle
+  4. Delete Vehicle
+  5. Search Vehicle (ID or Name)
+  6. Manage Availability
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 6
+(Type :q at any prompt to cancel.)
+Vehicle ID: 3
+  Current status    : MAINTENANCE
+  1. Mark as AVAILABLE (back in service)
+  2. Mark as MAINTENANCE (not rentable)
+Choose 1 or 2: 1
+[OK] Toyota Innova is now AVAILABLE.
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Add Vehicle
+  2. Display All Vehicles
+  3. Update Vehicle
+  4. Delete Vehicle
+  5. Search Vehicle (ID or Name)
+  6. Manage Availability
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                    VEHICLE RENTAL MANAGEMENT SYSTEM
+========================================================================
+  1. Vehicle Management
+  2. Customer Management
+  3. Rental Management
+  4. Return Management
+  5. Payment Management
+  6. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 2
+
+========================================================================
+                          CUSTOMER MANAGEMENT
+========================================================================
+  1. Register Customer
+  2. View All Customers
+  3. Update Customer
+  4. Search Customer (ID or Name)
+  5. Delete Customer
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Full name: Asha Rao
+Phone (10 digits): 9876543210
+Email (Enter to skip): asha@example.com
+Driving licence no: MH1220200001
+Address: Kothrud, Pune
+[OK] Customer registered with ID 1.
+
+========================================================================
+                          CUSTOMER MANAGEMENT
+========================================================================
+  1. Register Customer
+  2. View All Customers
+  3. Update Customer
+  4. Search Customer (ID or Name)
+  5. Delete Customer
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Full name: Ravi Kumar
+Phone (10 digits): 12345
+[ERROR] Phone number must be exactly 10 digits.
+Phone (10 digits): 9123456780
+Email (Enter to skip): 
+Driving licence no: MH1420210002
+Address: Andheri, Mumbai
+[OK] Customer registered with ID 2.
+
+========================================================================
+                          CUSTOMER MANAGEMENT
+========================================================================
+  1. Register Customer
+  2. View All Customers
+  3. Update Customer
+  4. Search Customer (ID or Name)
+  5. Delete Customer
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Full name: Temp Person
+Phone (10 digits): 9000000000
+Email (Enter to skip): 
+Driving licence no: MH0120220003
+Address: Nashik
+[OK] Customer registered with ID 3.
+
+========================================================================
+                          CUSTOMER MANAGEMENT
+========================================================================
+  1. Register Customer
+  2. View All Customers
+  3. Update Customer
+  4. Search Customer (ID or Name)
+  5. Delete Customer
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 2
++----+-------------+------------+------------------+--------------+-----------------+
+| ID | Name        | Phone      | Email            | Licence No   | Address         |
++----+-------------+------------+------------------+--------------+-----------------+
+| 1  | Asha Rao    | 9876543210 | asha@example.com | MH1220200001 | Kothrud, Pune   |
+| 2  | Ravi Kumar  | 9123456780 | -                | MH1420210002 | Andheri, Mumbai |
+| 3  | Temp Person | 9000000000 | -                | MH0120220003 | Nashik          |
++----+-------------+------------+------------------+--------------+-----------------+
+3 record(s).
+
+========================================================================
+                          CUSTOMER MANAGEMENT
+========================================================================
+  1. Register Customer
+  2. View All Customers
+  3. Update Customer
+  4. Search Customer (ID or Name)
+  5. Delete Customer
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 3
+(Type :q at any prompt to cancel.)
+Customer ID: 2
+Press Enter to keep the value shown in [brackets].
+Full name [Ravi Kumar]: 
+Phone [9123456780]: 
+Email (- to remove) []: ravi@example.com
+Driving licence no [MH1420210002]: 
+Address [Andheri, Mumbai]: 
+[OK] Customer updated.
+
+========================================================================
+                          CUSTOMER MANAGEMENT
+========================================================================
+  1. Register Customer
+  2. View All Customers
+  3. Update Customer
+  4. Search Customer (ID or Name)
+  5. Delete Customer
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 4
+(Type :q at any prompt to cancel.)
+Enter customer ID or part of the name: asha
++----+----------+------------+------------------+--------------+---------------+
+| ID | Name     | Phone      | Email            | Licence No   | Address       |
++----+----------+------------+------------------+--------------+---------------+
+| 1  | Asha Rao | 9876543210 | asha@example.com | MH1220200001 | Kothrud, Pune |
++----+----------+------------+------------------+--------------+---------------+
+1 record(s).
+
+========================================================================
+                          CUSTOMER MANAGEMENT
+========================================================================
+  1. Register Customer
+  2. View All Customers
+  3. Update Customer
+  4. Search Customer (ID or Name)
+  5. Delete Customer
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 5
+(Type :q at any prompt to cancel.)
+Customer ID: 3
+Delete customer Temp Person? (y/n): y
+[OK] Customer deleted.
+
+========================================================================
+                          CUSTOMER MANAGEMENT
+========================================================================
+  1. Register Customer
+  2. View All Customers
+  3. Update Customer
+  4. Search Customer (ID or Name)
+  5. Delete Customer
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                    VEHICLE RENTAL MANAGEMENT SYSTEM
+========================================================================
+  1. Vehicle Management
+  2. Customer Management
+  3. Rental Management
+  4. Return Management
+  5. Payment Management
+  6. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 3
+
+========================================================================
+                           RENTAL MANAGEMENT
+========================================================================
+  1. Rent a Vehicle
+  2. View Open Rentals and Bookings
+  3. Cancel a Booking
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
++----+---------------+---------+------------+-------------+-----------+
+| ID | Name          | Type    | Reg. No    | Rate/Day    | Status    |
++----+---------------+---------+------------+-------------+-----------+
+| 1  | Maruti Swift  | Car     | MH12AB1234 | Rs. 1500.00 | AVAILABLE |
+| 2  | Honda Activa  | Scooter | MH12CD5678 | Rs. 450.00  | AVAILABLE |
+| 3  | Toyota Innova | Van     | MH14EF4321 | Rs. 3000.00 | AVAILABLE |
++----+---------------+---------+------------+-------------+-----------+
+3 record(s).
+A RENTED vehicle can still be booked for dates that are free.
+Vehicle ID: 1
+Customer ID: 1
+Start date (yyyy-mm-dd) [2026-12-05]: 2026-12-01
+End date (yyyy-mm-dd): 2026-12-03
+------------------------------------------------------------------------
+  Vehicle           : Maruti Swift (MH12AB1234)
+  Customer          : Asha Rao
+  Period            : 2026-12-01 to 2026-12-03
+  Duration          : 3 day(s)
+  Rate per day      : Rs. 1500.00
+  Rental charges    : Rs. 4500.00
+------------------------------------------------------------------------
+Confirm this rental? (y/n): y
+[OK] Rental #1 saved (OVERDUE).
+
+========================================================================
+                           RENTAL MANAGEMENT
+========================================================================
+  1. Rent a Vehicle
+  2. View Open Rentals and Bookings
+  3. Cancel a Booking
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
++----+---------------+---------+------------+-------------+-----------+
+| ID | Name          | Type    | Reg. No    | Rate/Day    | Status    |
++----+---------------+---------+------------+-------------+-----------+
+| 1  | Maruti Swift  | Car     | MH12AB1234 | Rs. 1500.00 | RENTED    |
+| 2  | Honda Activa  | Scooter | MH12CD5678 | Rs. 450.00  | AVAILABLE |
+| 3  | Toyota Innova | Van     | MH14EF4321 | Rs. 3000.00 | AVAILABLE |
++----+---------------+---------+------------+-------------+-----------+
+3 record(s).
+A RENTED vehicle can still be booked for dates that are free.
+Vehicle ID: 2
+Customer ID: 2
+Start date (yyyy-mm-dd) [2026-12-05]: 
+End date (yyyy-mm-dd): 2026-12-07
+------------------------------------------------------------------------
+  Vehicle           : Honda Activa (MH12CD5678)
+  Customer          : Ravi Kumar
+  Period            : 2026-12-05 to 2026-12-07
+  Duration          : 3 day(s)
+  Rate per day      : Rs. 450.00
+  Rental charges    : Rs. 1350.00
+------------------------------------------------------------------------
+Confirm this rental? (y/n): y
+[OK] Rental #2 saved (ACTIVE).
+
+========================================================================
+                           RENTAL MANAGEMENT
+========================================================================
+  1. Rent a Vehicle
+  2. View Open Rentals and Bookings
+  3. Cancel a Booking
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
++----+---------------+---------+------------+-------------+-----------+
+| ID | Name          | Type    | Reg. No    | Rate/Day    | Status    |
++----+---------------+---------+------------+-------------+-----------+
+| 1  | Maruti Swift  | Car     | MH12AB1234 | Rs. 1500.00 | RENTED    |
+| 2  | Honda Activa  | Scooter | MH12CD5678 | Rs. 450.00  | RENTED    |
+| 3  | Toyota Innova | Van     | MH14EF4321 | Rs. 3000.00 | AVAILABLE |
++----+---------------+---------+------------+-------------+-----------+
+3 record(s).
+A RENTED vehicle can still be booked for dates that are free.
+Vehicle ID: 2
+Customer ID: 1
+Start date (yyyy-mm-dd) [2026-12-05]: 2026-12-06
+End date (yyyy-mm-dd): 2026-12-08
+[ERROR] Vehicle not available: rental #2 covers 2026-12-05 to 2026-12-07.
+
+========================================================================
+                           RENTAL MANAGEMENT
+========================================================================
+  1. Rent a Vehicle
+  2. View Open Rentals and Bookings
+  3. Cancel a Booking
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
++----+---------------+---------+------------+-------------+-----------+
+| ID | Name          | Type    | Reg. No    | Rate/Day    | Status    |
++----+---------------+---------+------------+-------------+-----------+
+| 1  | Maruti Swift  | Car     | MH12AB1234 | Rs. 1500.00 | RENTED    |
+| 2  | Honda Activa  | Scooter | MH12CD5678 | Rs. 450.00  | RENTED    |
+| 3  | Toyota Innova | Van     | MH14EF4321 | Rs. 3000.00 | AVAILABLE |
++----+---------------+---------+------------+-------------+-----------+
+3 record(s).
+A RENTED vehicle can still be booked for dates that are free.
+Vehicle ID: 99
+[ERROR] No vehicle found with ID 99.
+
+========================================================================
+                           RENTAL MANAGEMENT
+========================================================================
+  1. Rent a Vehicle
+  2. View Open Rentals and Bookings
+  3. Cancel a Booking
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
++----+---------------+---------+------------+-------------+-----------+
+| ID | Name          | Type    | Reg. No    | Rate/Day    | Status    |
++----+---------------+---------+------------+-------------+-----------+
+| 1  | Maruti Swift  | Car     | MH12AB1234 | Rs. 1500.00 | RENTED    |
+| 2  | Honda Activa  | Scooter | MH12CD5678 | Rs. 450.00  | RENTED    |
+| 3  | Toyota Innova | Van     | MH14EF4321 | Rs. 3000.00 | AVAILABLE |
++----+---------------+---------+------------+-------------+-----------+
+3 record(s).
+A RENTED vehicle can still be booked for dates that are free.
+Vehicle ID: 3
+Customer ID: 2
+Start date (yyyy-mm-dd) [2026-12-05]: 2026-12-10
+End date (yyyy-mm-dd): 2026-12-12
+------------------------------------------------------------------------
+  Vehicle           : Toyota Innova (MH14EF4321)
+  Customer          : Ravi Kumar
+  Period            : 2026-12-10 to 2026-12-12
+  Duration          : 3 day(s)
+  Rate per day      : Rs. 3000.00
+  Rental charges    : Rs. 9000.00
+------------------------------------------------------------------------
+Confirm this rental? (y/n): y
+[OK] Rental #3 saved (BOOKED).
+
+========================================================================
+                           RENTAL MANAGEMENT
+========================================================================
+  1. Rent a Vehicle
+  2. View Open Rentals and Bookings
+  3. Cancel a Booking
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 2
++----+---------------+------------+------------+------------+------+-------------+---------+
+| ID | Vehicle       | Customer   | Start      | End        | Days | Charges     | Status  |
++----+---------------+------------+------------+------------+------+-------------+---------+
+| 1  | Maruti Swift  | Asha Rao   | 2026-12-01 | 2026-12-03 | 3    | Rs. 4500.00 | OVERDUE |
+| 2  | Honda Activa  | Ravi Kumar | 2026-12-05 | 2026-12-07 | 3    | Rs. 1350.00 | ACTIVE  |
+| 3  | Toyota Innova | Ravi Kumar | 2026-12-10 | 2026-12-12 | 3    | Rs. 9000.00 | BOOKED  |
++----+---------------+------------+------------+------------+------+-------------+---------+
+3 record(s).
+
+========================================================================
+                           RENTAL MANAGEMENT
+========================================================================
+  1. Rent a Vehicle
+  2. View Open Rentals and Bookings
+  3. Cancel a Booking
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 3
+(Type :q at any prompt to cancel.)
++----+---------------+------------+------------+------------+------+-------------+---------+
+| ID | Vehicle       | Customer   | Start      | End        | Days | Charges     | Status  |
++----+---------------+------------+------------+------------+------+-------------+---------+
+| 1  | Maruti Swift  | Asha Rao   | 2026-12-01 | 2026-12-03 | 3    | Rs. 4500.00 | OVERDUE |
+| 2  | Honda Activa  | Ravi Kumar | 2026-12-05 | 2026-12-07 | 3    | Rs. 1350.00 | ACTIVE  |
+| 3  | Toyota Innova | Ravi Kumar | 2026-12-10 | 2026-12-12 | 3    | Rs. 9000.00 | BOOKED  |
++----+---------------+------------+------------+------------+------+-------------+---------+
+3 record(s).
+Rental ID to cancel: 3
+Cancel booking #3? (y/n): y
+[OK] Booking #3 cancelled.
+
+========================================================================
+                           RENTAL MANAGEMENT
+========================================================================
+  1. Rent a Vehicle
+  2. View Open Rentals and Bookings
+  3. Cancel a Booking
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                    VEHICLE RENTAL MANAGEMENT SYSTEM
+========================================================================
+  1. Vehicle Management
+  2. Customer Management
+  3. Rental Management
+  4. Return Management
+  5. Payment Management
+  6. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 4
+
+========================================================================
+                           RETURN MANAGEMENT
+========================================================================
+  1. Return a Vehicle
+  2. View Return Records
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
++----+--------------+------------+------------+------------+------+-------------+---------+
+| ID | Vehicle      | Customer   | Start      | End        | Days | Charges     | Status  |
++----+--------------+------------+------------+------------+------+-------------+---------+
+| 1  | Maruti Swift | Asha Rao   | 2026-12-01 | 2026-12-03 | 3    | Rs. 4500.00 | OVERDUE |
+| 2  | Honda Activa | Ravi Kumar | 2026-12-05 | 2026-12-07 | 3    | Rs. 1350.00 | ACTIVE  |
++----+--------------+------------+------------+------------+------+-------------+---------+
+2 record(s).
+Rental ID to return: 99
+[ERROR] No rental found with ID 99.
+
+========================================================================
+                           RETURN MANAGEMENT
+========================================================================
+  1. Return a Vehicle
+  2. View Return Records
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
++----+--------------+------------+------------+------------+------+-------------+---------+
+| ID | Vehicle      | Customer   | Start      | End        | Days | Charges     | Status  |
++----+--------------+------------+------------+------------+------+-------------+---------+
+| 1  | Maruti Swift | Asha Rao   | 2026-12-01 | 2026-12-03 | 3    | Rs. 4500.00 | OVERDUE |
+| 2  | Honda Activa | Ravi Kumar | 2026-12-05 | 2026-12-07 | 3    | Rs. 1350.00 | ACTIVE  |
++----+--------------+------------+------------+------------+------+-------------+---------+
+2 record(s).
+Rental ID to return: 1
+Return date (yyyy-mm-dd) [2026-12-05]: 2026-02-30
+[ERROR] Invalid date. Use a real date such as 2026-12-05.
+Return date (yyyy-mm-dd) [2026-12-05]: 
+------------------------------------------------------------------------
+  Vehicle           : Maruti Swift
+  Customer          : Asha Rao
+  Due date          : 2026-12-03
+  Return date       : 2026-12-05
+  Rental charges    : Rs. 4500.00
+  Late days         : 2
+  Late charges      : Rs. 4500.00 (150% of daily rate per late day)
+  TOTAL AMOUNT      : Rs. 9000.00
+------------------------------------------------------------------------
+Confirm return? (y/n): y
+[OK] Vehicle returned. Record the payment under Payment Management.
+
+========================================================================
+                           RETURN MANAGEMENT
+========================================================================
+  1. Return a Vehicle
+  2. View Return Records
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
++----+--------------+------------+------------+------------+------+-------------+--------+
+| ID | Vehicle      | Customer   | Start      | End        | Days | Charges     | Status |
++----+--------------+------------+------------+------------+------+-------------+--------+
+| 2  | Honda Activa | Ravi Kumar | 2026-12-05 | 2026-12-07 | 3    | Rs. 1350.00 | ACTIVE |
++----+--------------+------------+------------+------------+------+-------------+--------+
+1 record(s).
+Rental ID to return: 2
+Return date (yyyy-mm-dd) [2026-12-05]: 
+------------------------------------------------------------------------
+  Vehicle           : Honda Activa
+  Customer          : Ravi Kumar
+  Due date          : 2026-12-07
+  Return date       : 2026-12-05
+  Rental charges    : Rs. 1350.00
+  Late days         : 0
+  Late charges      : Rs. 0.00 (150% of daily rate per late day)
+  TOTAL AMOUNT      : Rs. 1350.00
+------------------------------------------------------------------------
+Confirm return? (y/n): y
+[OK] Vehicle returned. Record the payment under Payment Management.
+
+========================================================================
+                           RETURN MANAGEMENT
+========================================================================
+  1. Return a Vehicle
+  2. View Return Records
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+[INFO] No records found.
+
+========================================================================
+                           RETURN MANAGEMENT
+========================================================================
+  1. Return a Vehicle
+  2. View Return Records
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 2
++----+--------+-------------+-----------+-------------+-------------+-------------+
+| ID | Rental | Returned On | Late Days | Rental Amt  | Late Fee    | Total       |
++----+--------+-------------+-----------+-------------+-------------+-------------+
+| 1  | 1      | 2026-12-05  | 2         | Rs. 4500.00 | Rs. 4500.00 | Rs. 9000.00 |
+| 2  | 2      | 2026-12-05  | 0         | Rs. 1350.00 | Rs. 0.00    | Rs. 1350.00 |
++----+--------+-------------+-----------+-------------+-------------+-------------+
+2 record(s).
+
+========================================================================
+                           RETURN MANAGEMENT
+========================================================================
+  1. Return a Vehicle
+  2. View Return Records
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                    VEHICLE RENTAL MANAGEMENT SYSTEM
+========================================================================
+  1. Vehicle Management
+  2. Customer Management
+  3. Rental Management
+  4. Return Management
+  5. Payment Management
+  6. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 5
+
+========================================================================
+                           PAYMENT MANAGEMENT
+========================================================================
+  1. Generate Rental Bill
+  2. Record Payment
+  3. Payment History
+  4. Pending Dues
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Rental ID: 1
+
+========================================================================
+                        RENTAL BILL - Rental #1
+========================================================================
+  Customer          : Asha Rao (ID 1)
+  Phone             : 9876543210
+  Vehicle           : Maruti Swift (ID 1)
+  Period            : 2026-12-01 to 2026-12-03 (3 day(s))
+  Rate per day      : Rs. 1500.00
+  Status            : RETURNED
+------------------------------------------------------------------------
+  Returned on       : 2026-12-05
+  Rental charges    : Rs. 4500.00
+  Late charges      : Rs. 4500.00 (2 late day(s))
+  TOTAL AMOUNT      : Rs. 9000.00
+  Amount paid       : Rs. 0.00
+  BALANCE DUE       : Rs. 9000.00
+  Payment status    : UNPAID
+------------------------------------------------------------------------
+
+========================================================================
+                           PAYMENT MANAGEMENT
+========================================================================
+  1. Generate Rental Bill
+  2. Record Payment
+  3. Payment History
+  4. Pending Dues
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 2
+(Type :q at any prompt to cancel.)
+Pending dues:
++--------+------------+-------------+----------+-------------+
+| Rental | Customer   | Total       | Paid     | Due         |
++--------+------------+-------------+----------+-------------+
+| 1      | Asha Rao   | Rs. 9000.00 | Rs. 0.00 | Rs. 9000.00 |
+| 2      | Ravi Kumar | Rs. 1350.00 | Rs. 0.00 | Rs. 1350.00 |
++--------+------------+-------------+----------+-------------+
+2 record(s).
+Rental ID: 1
+  Balance due       : Rs. 9000.00
+Amount received (Enter = full balance) [9000.00]: 99999
+[ERROR] Amount is more than the balance due (Rs. 9000.00).
+Amount received (Enter = full balance) [9000.00]: 4000
+  1. Cash
+  2. UPI
+Payment method: 1
+[OK] Payment #1 of Rs. 4000.00 recorded.
+
+========================================================================
+                        RENTAL BILL - Rental #1
+========================================================================
+  Customer          : Asha Rao (ID 1)
+  Phone             : 9876543210
+  Vehicle           : Maruti Swift (ID 1)
+  Period            : 2026-12-01 to 2026-12-03 (3 day(s))
+  Rate per day      : Rs. 1500.00
+  Status            : RETURNED
+------------------------------------------------------------------------
+  Returned on       : 2026-12-05
+  Rental charges    : Rs. 4500.00
+  Late charges      : Rs. 4500.00 (2 late day(s))
+  TOTAL AMOUNT      : Rs. 9000.00
+  Amount paid       : Rs. 4000.00
+  BALANCE DUE       : Rs. 5000.00
+  Payment status    : PARTLY PAID
+------------------------------------------------------------------------
+
+========================================================================
+                           PAYMENT MANAGEMENT
+========================================================================
+  1. Generate Rental Bill
+  2. Record Payment
+  3. Payment History
+  4. Pending Dues
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 2
+(Type :q at any prompt to cancel.)
+Pending dues:
++--------+------------+-------------+-------------+-------------+
+| Rental | Customer   | Total       | Paid        | Due         |
++--------+------------+-------------+-------------+-------------+
+| 1      | Asha Rao   | Rs. 9000.00 | Rs. 4000.00 | Rs. 5000.00 |
+| 2      | Ravi Kumar | Rs. 1350.00 | Rs. 0.00    | Rs. 1350.00 |
++--------+------------+-------------+-------------+-------------+
+2 record(s).
+Rental ID: 2
+  Balance due       : Rs. 1350.00
+Amount received (Enter = full balance) [1350.00]: 500
+  1. Cash
+  2. UPI
+Payment method: 2
+UPI transaction reference: UPI4567890123
+[OK] Payment #2 of Rs. 500.00 recorded.
+
+========================================================================
+                        RENTAL BILL - Rental #2
+========================================================================
+  Customer          : Ravi Kumar (ID 2)
+  Phone             : 9123456780
+  Vehicle           : Honda Activa (ID 2)
+  Period            : 2026-12-05 to 2026-12-07 (3 day(s))
+  Rate per day      : Rs. 450.00
+  Status            : RETURNED
+------------------------------------------------------------------------
+  Returned on       : 2026-12-05
+  Rental charges    : Rs. 1350.00
+  Late charges      : Rs. 0.00 (0 late day(s))
+  TOTAL AMOUNT      : Rs. 1350.00
+  Amount paid       : Rs. 500.00
+  BALANCE DUE       : Rs. 850.00
+  Payment status    : PARTLY PAID
+------------------------------------------------------------------------
+
+========================================================================
+                           PAYMENT MANAGEMENT
+========================================================================
+  1. Generate Rental Bill
+  2. Record Payment
+  3. Payment History
+  4. Pending Dues
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 2
+(Type :q at any prompt to cancel.)
+Pending dues:
++--------+------------+-------------+-------------+-------------+
+| Rental | Customer   | Total       | Paid        | Due         |
++--------+------------+-------------+-------------+-------------+
+| 1      | Asha Rao   | Rs. 9000.00 | Rs. 4000.00 | Rs. 5000.00 |
+| 2      | Ravi Kumar | Rs. 1350.00 | Rs. 500.00  | Rs. 850.00  |
++--------+------------+-------------+-------------+-------------+
+2 record(s).
+Rental ID: 2
+  Balance due       : Rs. 850.00
+Amount received (Enter = full balance) [850.00]: 
+  1. Cash
+  2. UPI
+Payment method: 1
+[OK] Payment #3 of Rs. 850.00 recorded.
+
+========================================================================
+                        RENTAL BILL - Rental #2
+========================================================================
+  Customer          : Ravi Kumar (ID 2)
+  Phone             : 9123456780
+  Vehicle           : Honda Activa (ID 2)
+  Period            : 2026-12-05 to 2026-12-07 (3 day(s))
+  Rate per day      : Rs. 450.00
+  Status            : RETURNED
+------------------------------------------------------------------------
+  Returned on       : 2026-12-05
+  Rental charges    : Rs. 1350.00
+  Late charges      : Rs. 0.00 (0 late day(s))
+  TOTAL AMOUNT      : Rs. 1350.00
+  Amount paid       : Rs. 1350.00
+  BALANCE DUE       : Rs. 0.00
+  Payment status    : PAID
+------------------------------------------------------------------------
+
+========================================================================
+                           PAYMENT MANAGEMENT
+========================================================================
+  1. Generate Rental Bill
+  2. Record Payment
+  3. Payment History
+  4. Pending Dues
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 3
++----+--------+-------------+--------+---------------+---------------------+
+| ID | Rental | Amount      | Method | UPI Reference | Paid At             |
++----+--------+-------------+--------+---------------+---------------------+
+| 1  | 1      | Rs. 4000.00 | CASH   | -             | 2026-12-05 15:01:37 |
+| 2  | 2      | Rs. 500.00  | UPI    | UPI4567890123 | 2026-12-05 15:01:37 |
+| 3  | 2      | Rs. 850.00  | CASH   | -             | 2026-12-05 15:01:37 |
++----+--------+-------------+--------+---------------+---------------------+
+3 record(s).
+
+========================================================================
+                           PAYMENT MANAGEMENT
+========================================================================
+  1. Generate Rental Bill
+  2. Record Payment
+  3. Payment History
+  4. Pending Dues
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 4
+Pending dues:
++--------+----------+-------------+-------------+-------------+
+| Rental | Customer | Total       | Paid        | Due         |
++--------+----------+-------------+-------------+-------------+
+| 1      | Asha Rao | Rs. 9000.00 | Rs. 4000.00 | Rs. 5000.00 |
++--------+----------+-------------+-------------+-------------+
+1 record(s).
+
+========================================================================
+                           PAYMENT MANAGEMENT
+========================================================================
+  1. Generate Rental Bill
+  2. Record Payment
+  3. Payment History
+  4. Pending Dues
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                    VEHICLE RENTAL MANAGEMENT SYSTEM
+========================================================================
+  1. Vehicle Management
+  2. Customer Management
+  3. Rental Management
+  4. Return Management
+  5. Payment Management
+  6. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 6
+
+========================================================================
+                                REPORTS
+========================================================================
+  1. All Rental Records
+  2. Currently Rented Vehicles
+  3. Available Vehicles
+  4. Total Rental Income
+  5. Rental History by Customer ID
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
++----+---------------+------------+------------+------------+------+-------------+-----------+
+| ID | Vehicle       | Customer   | Start      | End        | Days | Charges     | Status    |
++----+---------------+------------+------------+------------+------+-------------+-----------+
+| 1  | Maruti Swift  | Asha Rao   | 2026-12-01 | 2026-12-03 | 3    | Rs. 4500.00 | RETURNED  |
+| 2  | Honda Activa  | Ravi Kumar | 2026-12-05 | 2026-12-07 | 3    | Rs. 1350.00 | RETURNED  |
+| 3  | Toyota Innova | Ravi Kumar | 2026-12-10 | 2026-12-12 | 3    | Rs. 9000.00 | CANCELLED |
++----+---------------+------------+------------+------------+------+-------------+-----------+
+3 record(s).
+
+========================================================================
+                                REPORTS
+========================================================================
+  1. All Rental Records
+  2. Currently Rented Vehicles
+  3. Available Vehicles
+  4. Total Rental Income
+  5. Rental History by Customer ID
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 2
+[INFO] No records found.
+
+========================================================================
+                                REPORTS
+========================================================================
+  1. All Rental Records
+  2. Currently Rented Vehicles
+  3. Available Vehicles
+  4. Total Rental Income
+  5. Rental History by Customer ID
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 3
++----+---------------+---------+------------+-------------+-----------+
+| ID | Name          | Type    | Reg. No    | Rate/Day    | Status    |
++----+---------------+---------+------------+-------------+-----------+
+| 1  | Maruti Swift  | Car     | MH12AB1234 | Rs. 1500.00 | AVAILABLE |
+| 2  | Honda Activa  | Scooter | MH12CD5678 | Rs. 450.00  | AVAILABLE |
+| 3  | Toyota Innova | Van     | MH14EF4321 | Rs. 3000.00 | AVAILABLE |
++----+---------------+---------+------------+-------------+-----------+
+3 record(s).
+
+========================================================================
+                                REPORTS
+========================================================================
+  1. All Rental Records
+  2. Currently Rented Vehicles
+  3. Available Vehicles
+  4. Total Rental Income
+  5. Rental History by Customer ID
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 4
+
+========================================================================
+                             RENTAL INCOME
+========================================================================
+  Received by cash  : Rs. 4850.00
+  Received by UPI   : Rs. 500.00
+  TOTAL INCOME      : Rs. 5350.00
+------------------------------------------------------------------------
+  Total billed      : Rs. 10350.00
+  Outstanding       : Rs. 5000.00
+
+========================================================================
+                                REPORTS
+========================================================================
+  1. All Rental Records
+  2. Currently Rented Vehicles
+  3. Available Vehicles
+  4. Total Rental Income
+  5. Rental History by Customer ID
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 5
+(Type :q at any prompt to cancel.)
+Customer ID: 1
+Rental history of Asha Rao (ID 1):
++----+--------------+----------+------------+------------+------+-------------+----------+
+| ID | Vehicle      | Customer | Start      | End        | Days | Charges     | Status   |
++----+--------------+----------+------------+------------+------+-------------+----------+
+| 1  | Maruti Swift | Asha Rao | 2026-12-01 | 2026-12-03 | 3    | Rs. 4500.00 | RETURNED |
++----+--------------+----------+------------+------------+------+-------------+----------+
+1 record(s).
+
+========================================================================
+                                REPORTS
+========================================================================
+  1. All Rental Records
+  2. Currently Rented Vehicles
+  3. Available Vehicles
+  4. Total Rental Income
+  5. Rental History by Customer ID
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                    VEHICLE RENTAL MANAGEMENT SYSTEM
+========================================================================
+  1. Vehicle Management
+  2. Customer Management
+  3. Rental Management
+  4. Return Management
+  5. Payment Management
+  6. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 0
+Thank you. Goodbye!

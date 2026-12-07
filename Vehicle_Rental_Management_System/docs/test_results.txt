@@ -1,0 +1,78 @@
+Test run on Linux, JDK 21, with a test-only SQLite JDBC driver (not Xerial, not Windows).
+
+PASS  database initialises, and can be initialised again
+PASS  add and list vehicles
+PASS  find vehicle by ID
+PASS  search vehicle by name, any case
+PASS  search treats % literally
+PASS  duplicate registration
+PASS  zero daily rate
+PASS  update vehicle
+PASS  delete unused vehicle removes it
+PASS  delete unknown vehicle ID
+PASS  register and list customers
+PASS  search customer by name with apostrophe
+PASS  find customer by ID
+PASS  duplicate phone
+PASS  invalid phone
+PASS  update customer
+PASS  delete unused customer removes it
+PASS  same-day rental is 1 day
+PASS  inclusive day count
+PASS  end before start
+PASS  start too far in the past
+PASS  unknown vehicle ID
+PASS  unknown customer ID
+PASS  rental charge = days x rate
+PASS  vehicle becomes RENTED
+PASS  overdue vehicle cannot be booked
+PASS  advance booking leaves vehicle AVAILABLE
+PASS  double booking: same dates
+PASS  double booking: overlaps start
+PASS  double booking: overlaps end
+PASS  double booking: surrounds
+PASS  non-overlapping dates are accepted
+PASS  delete vehicle with open rental
+PASS  delete customer with open rental
+PASS  maintenance while rented
+PASS  currently rented excludes future bookings
+PASS  return unknown rental
+PASS  return a booking that has not started
+PASS  return date before start
+PASS  return date in the future
+PASS  payment before return
+PASS  3 late days charged at 150%
+PASS  total = rental + late fee
+PASS  vehicle AVAILABLE after return
+PASS  return the same rental twice
+PASS  early return charges the booked period, no late fee
+PASS  vehicle can be rented again on its return day
+PASS  negative payment
+PASS  overpayment
+PASS  unsupported method
+PASS  UPI without reference
+PASS  delete customer with unpaid bill
+PASS  partial payment leaves a balance
+PASS  bill fully paid
+PASS  pay a settled bill
+PASS  reuse a UPI reference
+PASS  payment history
+PASS  income by cash
+PASS  income by UPI
+PASS  no pending bills
+PASS  cancel booking
+PASS  cancel twice
+PASS  rent a vehicle under maintenance
+PASS  maintenance vehicle not listed as available
+PASS  back in service
+PASS  history by customer ID
+PASS  delete customer with history hides the record
+PASS  history kept after deletion
+PASS  delete vehicle with history hides the record
+PASS  registration can be reused after deletion
+PASS  all rental records report
+PASS  foreign key blocks an orphan rental
+PASS  check constraint blocks negative charges
+PASS  failed transaction is rolled back
+
+Passed: 74   Failed: 0
